@@ -1,14 +1,14 @@
 # Cloudflare DoH Proxy Panel
 
 <div align="center">
-  <a href="#english-version"><img src="https://raw.githubusercontent.com/arshia-ab10/cloudflare-doh-panel/main/assets/flags/us.svg" width="30" alt="English"> <b>English</b></a>
+  <a href="#english-version"><img src="https://raw.githubusercontent.com/arshia-ab-dev/cloudflare-doh-panel/main/assets/flags/us.svg" width="30" alt="English"> <b>English</b></a>
   &nbsp; | &nbsp;
-  <a href="#persian-version"><img src="https://raw.githubusercontent.com/arshia-ab10/cloudflare-doh-panel/main/assets/flags/ir.svg" width="30" alt="Persian"> <b>فارسی</b></a>
+  <a href="#persian-version"><img src="https://raw.githubusercontent.com/arshia-ab-dev/cloudflare-doh-panel/main/assets/flags/ir.svg" width="30" alt="Persian"> <b>فارسی</b></a>
 </div>
 
 ---
 
-<h2 id="english-version"><img src="https://raw.githubusercontent.com/arshia-ab10/cloudflare-doh-panel/main/assets/flags/us.svg" width="24" alt="US Flag"> English Version</h2>
+<h2 id="english-version"><img src="https://raw.githubusercontent.com/arshia-ab-dev/cloudflare-doh-panel/main/assets/flags/us.svg" width="24" alt="US Flag"> English Version</h2>
 
 A powerful, highly customizable, and stealthy **DNS over HTTPS (DoH) Proxy** built for Cloudflare Workers. It comes with a built-in, secure management dashboard to route, rewrite, and monitor your DNS traffic directly from the edge.
 
@@ -35,7 +35,7 @@ Choose the method that suits you best:
 #### Method 1: One-Click Deploy (Fastest & Easiest)
 Deploy directly from your browser in less than a minute. Cloudflare will automatically fork the repository, create the KV database, and deploy the worker.
 
-[![Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/arshia-ab10/cloudflare-doh-panel)
+[![Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/arshia-ab-dev/cloudflare-doh-panel)
 
 ---
 
@@ -57,7 +57,7 @@ If you want full control over the code and deployment process:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/arshia-ab10/cloudflare-doh-panel.git
+   git clone https://github.com/arshia-ab-dev/cloudflare-doh-panel.git
    cd cloudflare-doh-panel
    ```
 
@@ -95,7 +95,7 @@ Save these credentials! You will be required to change them upon your first logi
 
 ---
 
-<h2 id="persian-version" dir="rtl"><img src="https://raw.githubusercontent.com/arshia-ab10/cloudflare-doh-panel/main/assets/flags/ir.svg" width="24" alt="IR Flag"> نسخه فارسی</h2>
+<h2 id="persian-version" dir="rtl"><img src="https://raw.githubusercontent.com/arshia-ab-dev/cloudflare-doh-panel/main/assets/flags/ir.svg" width="24" alt="IR Flag"> نسخه فارسی</h2>
 
 <div dir="rtl">
 
@@ -124,7 +124,7 @@ Save these credentials! You will be required to change them upon your first logi
 #### روش ۱: نصب با یک کلیک (سریع‌ترین و ساده‌ترین)
 مستقیماً از مرورگر و بدون نیاز به ترمینال در کمتر از یک دقیقه پروژه را نصب کنید. کلودفلر به صورت خودکار دیتابیس KV را ساخته و پروژه را دیپلوی می‌کند.
 
-[![Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/arshia-ab10/cloudflare-doh-panel)
+[![Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/arshia-ab-dev/cloudflare-doh-panel)
 
 ---
 
@@ -146,7 +146,7 @@ npx cloudflare-doh-panel en
 
 ۱. کلون کردن پروژه از گیت‌هاب:
    ```bash
-   git clone https://github.com/arshia-ab10/cloudflare-doh-panel.git
+   git clone https://github.com/arshia-ab-dev/cloudflare-doh-panel.git
    cd cloudflare-doh-panel
    ```
 
